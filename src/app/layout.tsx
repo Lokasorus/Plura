@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { DM_Sans, Inter } from "next/font/google";
 import { ClerkProvider } from "@clerk/nextjs";
 import { dark } from "@clerk/themes";
 import "./globals.css";
 import { ThemeProvider } from "@/providers/theme-provider";
 
-const inter = Inter({ subsets: ["latin"] });
+const font = DM_Sans({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: "Plura",
@@ -24,7 +24,7 @@ export default function RootLayout({
       }}
     >
       <html lang="en" suppressHydrationWarning>
-         <body className={inter.className}>
+         <body className={font.className}>
          
         <ThemeProvider
          attribute="class"
